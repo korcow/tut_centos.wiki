@@ -3,35 +3,25 @@
 
 ## 목차
 
-- Linux의 특징
-
-- virtalbox에 centos 설치하기
-
-- 부팅순서
-
-- 기본 디렉토리
-
-- 자주 사용하는 프로그램 및 기본 명령어 
+- [Linux의 특징]()
+- [virtalbox에 centos 설치하기]()
+- [부팅순서]()
+- [기본 디렉토리]()
+- [자주 사용하는 프로그램 및 기본 명령어 ]()
 
     - [내부 명령어](./05_01_내부명령어)
-    - 외부 명령어 
-    - 파일관리 명령어
-    - 디렉토리관리 명령어
-    - 권한 및 소유권 관리 명령어
-    - 프로세스 관리
-    - bashrc, bashrc_profile
+    - [외부 명령어]()
+    - [파일관리 명령어]()
+    - [디렉토리관리 명령어]()
+    - [권한 및 소유권 관리 명령어]()
+    - [프로세스 관리]()
+    - [bashrc, bashrc_profile]()
 
-- bash shell
-
-- firewall
-
-- ssh server
-
-- apache web server
-
-- ftp server
-
-- oracle data base server
-
-- dns server
+- [bash shell]()
+- [firewall]()
+- [ssh server]()
+- [apache web server]()
+- [ftp server]()
+- [oracle data base server]()
+- [dns server]()
 
